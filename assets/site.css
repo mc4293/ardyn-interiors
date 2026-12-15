@@ -313,3 +313,8 @@
   .art-body strong{color:var(--ink);font-weight:500}
   .art-body a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px}
   @media(max-width:920px){.post-feature{grid-template-columns:1fr}}
+  /* home hero: inset panel instead of full bleed, so the 1080p video isn't stretched as far */
+  .home .hero{max-width:1600px;margin:calc(88px + clamp(12px,2vw,28px)) auto 0;width:calc(100% - 2*clamp(12px,2.6vw,40px));
+    min-height:clamp(480px,68vh,660px)}
+  .home main>section.hero+section{border-top:none}
+  @media(max-width:560px){.home .hero{width:100%;margin-top:80px}}
