@@ -320,3 +320,7 @@
   @media(max-width:560px){.home .hero{width:100%;margin-top:80px}}
   p{text-wrap:pretty}
   .plain-hero p,.page-hero p,.hero p,.sec-head .lead{text-wrap:balance}
+  /* page heroes: inset panel like the home hero, so 2000px photos aren't stretched edge to edge */
+  .inset-top .page-hero{max-width:1440px;margin:calc(88px + clamp(12px,2vw,28px)) auto clamp(12px,2vw,28px);width:calc(100% - 2*clamp(12px,2.6vw,40px));
+    min-height:clamp(380px,56vh,540px)}
+  @media(max-width:560px){.inset-top .page-hero{width:100%;margin-top:80px}}
