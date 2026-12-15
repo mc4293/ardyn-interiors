@@ -318,3 +318,5 @@
     min-height:clamp(480px,68vh,660px)}
   .home main>section.hero+section{border-top:none}
   @media(max-width:560px){.home .hero{width:100%;margin-top:80px}}
+  p{text-wrap:pretty}
+  .plain-hero p,.page-hero p,.hero p,.sec-head .lead{text-wrap:balance}
