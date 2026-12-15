@@ -33,7 +33,7 @@ Then open http://localhost:8000
 GitHub Pages: https://mc4293.github.io/ardyn-interiors/
 
 ## Still to add (real info — currently placeholders)
-Search the `*.html` files for `[` to find: service area/cities, phone, email,
+Search the `*.html` files for `[` to find: phone, email,
 Instagram handle, budget ranges on the contact form, the Black Rock case study's
 vision/challenge/testimonial.
 The hero uses the first 15s of the portfolio film; a narrative video piece is
