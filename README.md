@@ -1,11 +1,16 @@
 # Ardyn Interiors — website
 
-Single-page marketing site for **Ardyn Interiors**, an interior design studio
-(organic materials, thoughtful functionality, timeless living). Plain HTML +
-assets, no build step. Hosted free on **GitHub Pages**.
+Multi-page marketing site for **Ardyn Interiors**, a property styling studio
+(interiors, outdoor living, property refreshes, vacation and rental properties).
+Plain HTML + assets, no build step. Hosted free on **GitHub Pages**.
 
 ## Files
-- `index.html` — the whole site.
+- `index.html` — home. Other pages: `services.html`, `interior-styling.html`,
+  `outdoor-living.html`, `property-refresh.html`, `hospitality.html`,
+  `portfolio.html`, `black-rock-residence.html` (case study), `process.html`,
+  `about.html`, `the-edit.html` (journal), `contact.html`.
+- `assets/site.css` and `assets/site.js` — shared styles and scripts for every page.
+  The header and footer are repeated in each page, so a nav change means editing every file.
 - `assets/` — curated project photos + designer portrait.
 - `assets/video/` — muted looping hero video (from the portfolio film) + poster.
 - `assets/lake-havasu/` — The Black Rock Residence featured project (6 photos, paired so each row matches orientation).
@@ -26,7 +31,8 @@ Then open http://localhost:8000
 GitHub Pages: https://mc4293.github.io/ardyn-interiors/
 
 ## Still to add (real info — currently placeholders)
-Search `index.html` for `[` to find: service area/cities, phone, email,
-Instagram handle, the founder/about sentences, and real client reviews.
+Search the `*.html` files for `[` to find: service area/cities, phone, email,
+Instagram handle, budget ranges on the contact form, the Black Rock case study's
+vision/challenge/testimonial, and The Edit's first articles.
 The hero uses the first 15s of the portfolio film; a narrative video piece is
 in production and can be swapped in when ready.
