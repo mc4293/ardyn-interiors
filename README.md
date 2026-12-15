@@ -8,7 +8,9 @@ Plain HTML + assets, no build step. Hosted free on **GitHub Pages**.
 - `index.html` — home. Other pages: `services.html`, `interior-styling.html`,
   `outdoor-living.html`, `property-refresh.html`, `hospitality.html`,
   `portfolio.html`, `black-rock-residence.html` (case study), `process.html`,
-  `about.html`, `the-edit.html` (journal), `contact.html`.
+  `about.html`, `the-edit.html` (journal), `contact.html`, plus one page per
+  article in The Edit (e.g. `what-does-a-property-stylist-do.html`).
+- `sitemap.xml`, `robots.txt` — for search engines.
 - `assets/site.css` and `assets/site.js` — shared styles and scripts for every page.
   The header and footer are repeated in each page, so a nav change means editing every file.
 - `assets/` — curated project photos + designer portrait.
@@ -31,8 +33,15 @@ Then open http://localhost:8000
 GitHub Pages: https://mc4293.github.io/ardyn-interiors/
 
 ## Still to add (real info — currently placeholders)
-Search the `*.html` files for `[` to find: service area/cities, phone, email,
+Search the `*.html` files for `[` to find: phone, email,
 Instagram handle, budget ranges on the contact form, the Black Rock case study's
-vision/challenge/testimonial, and The Edit's first articles.
+vision/challenge/testimonial.
 The hero uses the first 15s of the portfolio film; a narrative video piece is
 in production and can be swapped in when ready.
+
+## SEO
+Every page has its own title, meta description, canonical URL, Open Graph and
+Twitter tags. Home has `ProfessionalService` structured data; articles have
+`BlogPosting` + breadcrumb data. Canonicals, `og:image`, and `sitemap.xml` use
+`https://mc4293.github.io/ardyn-interiors/` — **switch them to the custom domain
+when it's connected** (and `robots.txt` only takes effect at a domain root).

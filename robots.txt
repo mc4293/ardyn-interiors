@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mc4293.github.io/ardyn-interiors/sitemap.xml
