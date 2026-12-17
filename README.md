@@ -47,6 +47,6 @@ Twitter tags. Home has `ProfessionalService` structured data; articles have
 when it's connected** (and `robots.txt` only takes effect at a domain root).
 
 ## Stock imagery
-- Outdoor Living hero and the patio article image use a free Pexels photo by
-  Alef Morais (pexels.com/photo/34277689), loaded from Pexels' image CDN.
+- Outdoor Living hero and the patio article image use a free, landscaping-focused Pexels photo by
+  hello aesthe (pexels.com/photo/17893369), loaded from Pexels' image CDN.
   Swap in Gina's own outdoor photos once there's a strong one.
