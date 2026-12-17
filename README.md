@@ -45,3 +45,8 @@ Twitter tags. Home has `ProfessionalService` structured data; articles have
 `BlogPosting` + breadcrumb data. Canonicals, `og:image`, and `sitemap.xml` use
 `https://mc4293.github.io/ardyn-interiors/` — **switch them to the custom domain
 when it's connected** (and `robots.txt` only takes effect at a domain root).
+
+## Stock imagery
+- Outdoor Living hero and the patio article image use a free Pexels photo by
+  Alef Morais (pexels.com/photo/34277689), loaded from Pexels' image CDN.
+  Swap in Gina's own outdoor photos once there's a strong one.
