@@ -8,8 +8,8 @@ Plain HTML + assets, no build step. Hosted free on **GitHub Pages**.
 - `index.html` — home. Other pages: `services.html`, `interior-styling.html`,
   `outdoor-living.html`, `property-refresh.html`, `hospitality.html`,
   `portfolio.html`, `black-rock-residence.html` (case study), `process.html`,
-  `about.html`, `the-edit.html` (journal), `contact.html`, plus one page per
-  article in The Edit (e.g. `what-does-a-property-stylist-do.html`).
+  `about.html`, `styling-notes.html` (journal), `contact.html`, plus one page per
+  article in Styling Notes (e.g. `what-does-a-property-stylist-do.html`).
 - `sitemap.xml`, `robots.txt` — for search engines.
 - `assets/site.css` and `assets/site.js` — shared styles and scripts for every page.
   The header and footer are repeated in each page, so a nav change means editing every file.
